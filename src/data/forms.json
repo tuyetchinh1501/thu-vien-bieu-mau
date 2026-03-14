@@ -1,0 +1,170 @@
+[
+  {
+    "code": "BM.HCNS.01",
+    "name": "Phiếu Yêu Cầu Tuyển Dụng",
+    "dept": "HCNS",
+    "icon": "👤",
+    "desc": "Đề xuất tuyển dụng nhân sự mới cho bộ phận.",
+    "id": "1gJLXITc6Z5lnu1pP9PiD54jNT1Txjc-u2EK0Touy3A8",
+    "copyLink": "https://docs.google.com/document/d/1gJLXITc6Z5lnu1pP9PiD54jNT1Txjc-u2EK0Touy3A8/copy",
+    "instructions": [
+      "Ghi rõ vị trí, số lượng, mức lương đề xuất.",
+      "Đính kèm mô tả công việc (JD) chi tiết.",
+      "Trình Trưởng bộ phận phê duyệt trước khi gửi HR."
+    ]
+  },
+  {
+    "code": "BM.HCNS.02",
+    "name": "Đơn Xin Nghỉ Phép",
+    "dept": "HCNS",
+    "icon": "🏖️",
+    "desc": "Đăng ký nghỉ phép năm, nghỉ ốm, nghỉ việc riêng.",
+    "id": "1UTHIsqUka8boDa1eWiHucM45HWMKLPolCYY4jS9bNcA",
+    "copyLink": "https://docs.google.com/document/d/1UTHIsqUka8boDa1eWiHucM45HWMKLPolCYY4jS9bNcA/copy",
+    "instructions": [
+      "Nộp đơn trước ít nhất 3 ngày làm việc.",
+      "Nghỉ ốm trên 2 ngày phải có giấy xác nhận bác sĩ.",
+      "Bàn giao công việc cho đồng nghiệp trước khi nghỉ."
+    ]
+  },
+  {
+    "code": "BM.HCNS.03",
+    "name": "Tờ Trình Đề Xuất",
+    "dept": "HCNS",
+    "icon": "📝",
+    "desc": "Đề xuất phê duyệt các vấn đề phát sinh, mua sắm, nhân sự.",
+    "id": "1PQ77Hr8hXFtaBvm9_scAVNm4a7UBj6MPhOmopnKkC0U",
+    "copyLink": "https://docs.google.com/document/d/1PQ77Hr8hXFtaBvm9_scAVNm4a7UBj6MPhOmopnKkC0U/copy",
+    "instructions": [
+      "Nêu rõ lý do, nội dung đề xuất.",
+      "Đính kèm báo giá/tài liệu liên quan nếu có.",
+      "Trình ký theo phân quyền phê duyệt."
+    ]
+  },
+  {
+    "code": "BM.KT.01",
+    "name": "Giấy Đề Nghị Tạm Ứng",
+    "dept": "KeToan",
+    "icon": "💸",
+    "desc": "Tạm ứng tiền công tác phí, mua hàng gấp.",
+    "id": "12PD0JmNYbQlbMto4zGr-i7yh9OkQvhv1v2GuFUQFPUQ",
+    "copyLink": "https://docs.google.com/document/d/12PD0JmNYbQlbMto4zGr-i7yh9OkQvhv1v2GuFUQFPUQ/copy",
+    "instructions": [
+      "Ghi rõ mục đích sử dụng tiền tạm ứng.",
+      "Cam kết hoàn ứng trong vòng 7 ngày làm việc.",
+      "Ký và ghi rõ họ tên người đề nghị."
+    ]
+  },
+  {
+    "code": "BM.KT.02",
+    "name": "Đề Nghị Thanh Toán",
+    "dept": "KeToan",
+    "icon": "💰",
+    "desc": "Thanh toán chi phí công tác, mua sắm phục vụ công việc.",
+    "id": "19wUpwU_78OJC7nlMBoUySbZNoIrivgHA0q9oywpbiX8",
+    "copyLink": "https://docs.google.com/document/d/19wUpwU_78OJC7nlMBoUySbZNoIrivgHA0q9oywpbiX8/copy",
+    "instructions": [
+      "Đính kèm hoá đơn VAT gốc + biên bản bàn giao.",
+      "Ghi rõ số tiền bằng số và bằng chữ.",
+      "Không tẩy xóa trên phiếu."
+    ]
+  },
+  {
+    "code": "BM.KT.03",
+    "name": "Phiếu Thu",
+    "dept": "KeToan",
+    "icon": "🧾",
+    "desc": "Xác nhận thu tiền mặt từ khách hàng, đối tác.",
+    "id": "1PTeppgb47FP31j_gBoiaNLTmlSTKFospHzLomHIZnSo",
+    "copyLink": "https://docs.google.com/document/d/1PTeppgb47FP31j_gBoiaNLTmlSTKFospHzLomHIZnSo/copy",
+    "instructions": [
+      "Lập thành 2 liên: 1 liên lưu sổ, 1 liên giao người nộp.",
+      "Ghi rõ số tiền bằng số và bằng chữ.",
+      "Đánh số phiếu theo thứ tự thời gian."
+    ]
+  },
+  {
+    "code": "BM.KT.04",
+    "name": "Phiếu Chi",
+    "dept": "KeToan",
+    "icon": "💳",
+    "desc": "Xác nhận chi tiền mặt cho các khoản thanh toán.",
+    "id": "1I4fCaa8n4jOb0rp9Nxr22F8U8EsEtEV-CGNUqe2IAF0",
+    "copyLink": "https://docs.google.com/document/d/1I4fCaa8n4jOb0rp9Nxr22F8U8EsEtEV-CGNUqe2IAF0/copy",
+    "instructions": [
+      "Lập thành 2 liên: 1 liên lưu sổ, 1 liên giao người nhận.",
+      "Phải có đầy đủ chữ ký trước khi chi tiền.",
+      "Đánh số phiếu theo thứ tự thời gian."
+    ]
+  },
+  {
+    "code": "BM.MH.01",
+    "name": "Phiếu Yêu Cầu Mua Hàng",
+    "dept": "MuaHang",
+    "icon": "🛒",
+    "desc": "Đề xuất mua sắm trang thiết bị, văn phòng phẩm.",
+    "id": "13Sh8Nzr-2LSTjWlTOndSKM9jiONpNFY4SYmrRZeaLRQ",
+    "copyLink": "https://docs.google.com/document/d/13Sh8Nzr-2LSTjWlTOndSKM9jiONpNFY4SYmrRZeaLRQ/copy",
+    "instructions": [
+      "Liệt kê rõ tên hàng, quy cách, số lượng.",
+      "Đính kèm tối thiểu 3 báo giá nếu tổng giá trị > 5.000.000đ.",
+      "Thời gian xử lý: 3-5 ngày làm việc."
+    ]
+  },
+  {
+    "code": "BM.VH.01",
+    "name": "Biên Bản Họp",
+    "dept": "VanHanh",
+    "icon": "📋",
+    "desc": "Ghi nhận nội dung, quyết định và hành động sau cuộc họp.",
+    "id": "1MflU1UWqz0wYP_5sJsj0ckv6Tt38OYQA_CsD8agsIao",
+    "copyLink": "https://docs.google.com/document/d/1MflU1UWqz0wYP_5sJsj0ckv6Tt38OYQA_CsD8agsIao/copy",
+    "instructions": [
+      "Ghi nhận đầy đủ thành phần tham dự.",
+      "Liệt kê rõ từng quyết định và người chịu trách nhiệm.",
+      "Gửi biên bản cho tất cả người tham dự trong vòng 24h."
+    ]
+  },
+  {
+    "code": "BM.VH.02",
+    "name": "Biên Bản Bàn Giao Công Việc",
+    "dept": "VanHanh",
+    "icon": "🤝",
+    "desc": "Bàn giao công việc khi nghỉ phép, chuyển bộ phận, nghỉ việc.",
+    "id": "1aq0K7K0RdSKbj3wpsDGAj3bb04QxkXWr0sjEc5p6W6c",
+    "copyLink": "https://docs.google.com/document/d/1aq0K7K0RdSKbj3wpsDGAj3bb04QxkXWr0sjEc5p6W6c/copy",
+    "instructions": [
+      "Liệt kê tất cả đầu việc đang dở dang.",
+      "Ghi rõ tình trạng từng đầu việc (hoàn thành / đang xử lý).",
+      "Cả hai bên ký xác nhận sau khi bàn giao xong."
+    ]
+  },
+  {
+    "code": "BM.VH.03",
+    "name": "Biên Bản Nghiệm Thu",
+    "dept": "VanHanh",
+    "icon": "✅",
+    "desc": "Xác nhận hoàn thành công việc, dự án, dịch vụ.",
+    "id": "1uFBZoFc4u_aUL6Tx4wT5-7x8TzTgYnxRx_Y2UteCxCQ",
+    "copyLink": "https://docs.google.com/document/d/1uFBZoFc4u_aUL6Tx4wT5-7x8TzTgYnxRx_Y2UteCxCQ/copy",
+    "instructions": [
+      "Kiểm tra kỹ chất lượng trước khi ký nghiệm thu.",
+      "Ghi nhận cụ thể các hạng mục đạt/không đạt.",
+      "Nếu có lỗi, yêu cầu sửa chữa trước khi nghiệm thu lần 2."
+    ]
+  },
+  {
+    "code": "BM.IT.01",
+    "name": "Phiếu Yêu Cầu Hỗ Trợ IT",
+    "dept": "IT",
+    "icon": "💻",
+    "desc": "Yêu cầu hỗ trợ kỹ thuật, cấp tài khoản, sửa lỗi hệ thống.",
+    "id": "1q2l6_DwXP_1Gx0Psf3y2Wy2dA_bE_1fOWF6T45Yrg4k",
+    "copyLink": "https://docs.google.com/document/d/1q2l6_DwXP_1Gx0Psf3y2Wy2dA_bE_1fOWF6T45Yrg4k/copy",
+    "instructions": [
+      "Mô tả chi tiết lỗi/vấn đề gặp phải.",
+      "Đính kèm ảnh chụp màn hình nếu có.",
+      "Thời gian xử lý: Khẩn cấp (1h), Bình thường (24h), Dài hạn (theo thỏa thuận)."
+    ]
+  }
+]
