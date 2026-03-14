@@ -5,6 +5,7 @@
 > **Tác giả:** Tuyết Chinh (Chinh Nguyen)
 > **Phiên bản:** 2.0
 > **Ngày tạo:** 2026-03-14
+> **Live:** [thu-vien-bieu-mau.vercel.app](https://thu-vien-bieu-mau.vercel.app/)
 
 ---
 
@@ -20,47 +21,37 @@
 ## 💡 Giải pháp
 
 ```
-User vào webapp → Tìm kiếm/Lọc → Click "Truy cập"
+User vào webapp → Tìm kiếm/Lọc → Click "Xem chi tiết"
 → Popup hướng dẫn → Bấm "Tạo bản sao"
 → Google Docs mở /copy → File copy về Drive cá nhân
 → FILE GỐC KHÔNG BỊ THAY ĐỔI ✅
 ```
 
-## 🚀 Bắt Đầu Từ Đâu? (Step-by-step)
+---
 
-### Bước 1: Tạo biểu mẫu trên Google Docs (Chạy Script 1 lần)
+## 🚀 Hướng Dẫn Từng Bước
 
-> 📍 File: [`scripts/BatchCreateForms.gs`](scripts/BatchCreateForms.gs)
+### Phase 1: Lên kế hoạch (Guides 01–05)
 
-1. Truy cập [script.google.com](https://script.google.com) → **Dự án mới**
-2. Xóa code mặc định, **dán toàn bộ** nội dung file `BatchCreateForms.gs`
-3. Chọn hàm `createAllForms` từ dropdown → nhấn **▶ Run**
-4. Cấp quyền khi Google hỏi (lần đầu)
-5. Mở tab **Execution log** → copy đoạn **JSON** ở cuối
+| Bước | Guide | Nội dung |
+|------|-------|---------|
+| 1 | [01-brainstorm-worksheet.md](guides/01-brainstorm-worksheet.md) | Xác định đối tượng, mục tiêu, phạm vi |
+| 2 | [02-library-structure-design.md](guides/02-library-structure-design.md) | Thiết kế cấu trúc, đặt tên BM.XX.YY |
+| 3 | [03-style-format-standards.md](guides/03-style-format-standards.md) | Chuẩn font, màu, định dạng doanh nghiệp VN |
+| 4 | [04-workflow-mapping.md](guides/04-workflow-mapping.md) | Bản đồ quy trình sử dụng biểu mẫu |
+| 5 | [05-implementation-plan-template.md](guides/05-implementation-plan-template.md) | Template kế hoạch triển khai tổng hợp |
 
-**Kết quả:** 12 file Google Docs được tạo tự động trong folder `Kho_Bieu_Mau_Templates` trên Drive, kèm toàn bộ link và ID.
+### Phase 2: Thiết kế & Build (Guides 06)
 
-### Bước 2: Cấu hình dữ liệu cho Webapp
+| Bước | Guide | Nội dung |
+|------|-------|---------|
+| 6 | [06-style-selection.md](guides/06-style-selection.md) | Chọn style UI/UX — visual-first |
 
-1. Dán JSON từ Bước 1 vào file `src/data/forms.json`
-2. Tuỳ chỉnh tên công ty, logo, màu sắc trong `src/style.css`
+### Phase 3: Deploy (Guide 07)
 
-### Bước 3: Deploy lên Vercel
-
-1. Push code lên **GitHub** (repo mới)
-2. Vào [vercel.com](https://vercel.com) → **Import** repo đó
-3. Click **Deploy** → Có ngay link website
-4. Chia sẻ link cho nhân viên
-
-> Chi tiết: [`guides/deployment-guide.md`](guides/deployment-guide.md)
-
-### Bước 4: Tuỳ chỉnh & Mở rộng
-
-- Thêm biểu mẫu mới → Sửa `forms.json`
-- Đổi branding → Sửa `style.css`
-- Thêm phòng ban → Sửa filter trong `app.js`
-
-> Chi tiết: [`guides/customization-guide.md`](guides/customization-guide.md)
+| Bước | Guide | Nội dung |
+|------|-------|---------|
+| 7 | [07-deploy-guide.md](guides/07-deploy-guide.md) | Push GitHub → Deploy Vercel |
 
 ---
 
@@ -68,31 +59,36 @@ User vào webapp → Tìm kiếm/Lọc → Click "Truy cập"
 
 ```
 forms-library-webapp/
-├── README.md                           ← File này
-├── src/                                ← Source code webapp
-│   ├── index.html                      ← Giao diện chính
-│   ├── style.css                       ← Stylesheet
-│   ├── app.js                          ← Logic (Search, Filter, Modal, /copy)
+├── README.md                        ← File này — Tổng quan toàn bộ
+├── vercel.json                      ← Config deploy Vercel
+│
+├── guides/                          ← 7 bước hướng dẫn chi tiết
+│   ├── 01-brainstorm-worksheet.md
+│   ├── 02-library-structure-design.md
+│   ├── 03-style-format-standards.md
+│   ├── 04-workflow-mapping.md
+│   ├── 05-implementation-plan-template.md
+│   ├── 06-style-selection.md
+│   └── 07-deploy-guide.md
+│
+├── src/                             ← Source code webapp
+│   ├── index.html                   ← Giao diện chính
+│   ├── style.css                    ← Design system (EcoTrack green)
+│   ├── app.js                       ← Logic (Search, Filter, Modal)
 │   └── data/
-│       └── forms.json                  ← Config biểu mẫu (từ Bước 1)
-├── scripts/
-│   └── BatchCreateForms.gs            ← Script tạo 12 form tự động
-├── guides/
-│   ├── deployment-guide.md             ← SOP deploy GitHub + Vercel
-│   ├── template-preparation-guide.md   ← Chuẩn bị file Google Docs
-│   └── customization-guide.md          ← Tuỳ chỉnh branding, thêm form
-├── examples/
-│   └── sample-forms.json               ← Dữ liệu mẫu (12 biểu mẫu)
-└── case-study.md                       ← Bài viết chia sẻ kinh nghiệm
+│       └── forms.json               ← Config 12 biểu mẫu
+│
+└── scripts/
+    └── BatchCreateForms.gs          ← Script tạo form trên Google Docs
 ```
 
 ## 📋 Danh sách 12 biểu mẫu có sẵn
 
 | # | Mã | Tên | Phòng ban |
 |---|-----|------|-----------|
-| 1 | BM.HCNS.01 | Phiếu Yêu Cầu Tuyển Dụng | HCNS |
-| 2 | BM.HCNS.02 | Đơn Xin Nghỉ Phép | HCNS |
-| 3 | BM.HCNS.03 | Tờ Trình Đề Xuất | HCNS |
+| 1 | BM.HCNS.01 | Phiếu Yêu Cầu Tuyển Dụng | Nhân sự |
+| 2 | BM.HCNS.02 | Đơn Xin Nghỉ Phép | Nhân sự |
+| 3 | BM.HCNS.03 | Tờ Trình Đề Xuất | Nhân sự |
 | 4 | BM.KT.01 | Giấy Đề Nghị Tạm Ứng | Kế Toán |
 | 5 | BM.KT.02 | Đề Nghị Thanh Toán | Kế Toán |
 | 6 | BM.KT.03 | Phiếu Thu | Kế Toán |
@@ -105,6 +101,55 @@ forms-library-webapp/
 
 ---
 
+## 🎯 Workflow chính (dành cho doanh nghiệp)
+
+| Code | Workflow | Mô tả |
+|------|---------|-------|
+| WF-01 | Tìm biểu mẫu | Tìm nhanh form cần dùng |
+| WF-03 | Tạo bản sao | Click → Google Docs /copy |
+| WF-06 | Quản lý Admin | Admin cập nhật form gốc |
+| WF-07 | Nộp biểu mẫu | In hoặc gửi form đã điền |
+| WF-09 | Quản lý phiên bản | Kiểm soát form chuẩn |
+
+---
+
+## 🔧 Tuỳ chỉnh
+
+### Thêm biểu mẫu mới
+Sửa `src/data/forms.json` — thêm object mới:
+```json
+{
+  "code": "BM.XX.01",
+  "name": "Tên biểu mẫu",
+  "department": "TenPhongBan",
+  "icon": "📄",
+  "description": "Mô tả ngắn",
+  "googleDocId": "ID_TU_GOOGLE_DOCS",
+  "copyLink": "https://docs.google.com/document/d/ID/copy",
+  "instructions": ["Bước 1", "Bước 2", "Bước 3"]
+}
+```
+
+### Đổi branding
+- Màu sắc: Sửa CSS variables trong `src/style.css` (dòng 1-12)
+- Font: Thay `--font-heading` và `--font-body`
+- Logo: Sửa SVG trong `src/index.html`
+
+### Thêm phòng ban
+Sửa `DEPT_LABELS` và `DEPT_ICONS` trong `src/app.js`
+
+---
+
+## 📝 Bonus nâng cao (tự học)
+
+- [ ] Test responsive trên mobile
+- [ ] Thêm dark mode
+- [ ] Phân quyền theo phòng ban
+- [ ] Kết nối với Google Sheets làm database
+- [ ] Thêm thống kê lượt truy cập
+
+---
+
 ## 📜 License
 
-Được tạo bởi Tuyết Chinh. Sử dụng cho học viên của Chinh. Vui lòng không chia sẻ rộng rãi.
+Được tạo bởi Tuyết Chinh. Package dành cho học viên được hướng dẫn trực tiếp.
